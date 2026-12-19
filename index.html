@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Geodezja od podstaw</title>
+<meta name="theme-color" content="#14171a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Geodezja">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="h0">
+ <div class="top">
+  <a class="brand" href="#start">Geodezja od podstaw</a>
+  <form class="srch" id="srch" role="search"><input type="search" id="q" placeholder="Szukaj w lekcjach i słowniku" aria-label="Szukaj w lekcjach i słowniku" autocomplete="off"></form>
+ </div>
+ <nav class="mn" id="mn" aria-label="Główne">
+  <a href="#start">Start</a>
+  <a href="#kurs">Kurs</a>
+  <a href="#fiszki">Fiszki <span class="cnt" id="due"></span></a>
+  <a href="#egzamin">Egzamin próbny</a>
+  <a href="#zlecenia">Zlecenia</a>
+  <a href="#narzedzia">Narzędzia</a>
+  <a href="#slownik">Słownik</a>
+ </nav>
+ <div class="tape"></div>
+</header>
+<main class="view" id="view"><p class="load">Ładowanie kursu…</p></main>
+<footer><div>
+ <p>Materiał do nauki, nie porada prawna. Przepisy omawiane w lekcjach prawnych zmieniają się — przed praktycznym zastosowaniem sprawdź aktualny tekst w Internetowym Systemie Aktów Prawnych (isap.sejm.gov.pl). Obliczenia odwzorowań sprawdzono z biblioteką PROJ. Postęp nauki zapisuje się na tym urządzeniu. Po pierwszym otwarciu kurs działa bez internetu.</p>
+</div></footer>
+<script src="js/core.js"></script>
+<script src="js/widgets-a.js"></script>
+<script src="js/widgets-b.js"></script>
+<script src="js/widgets-c.js"></script>
+<script src="js/c1-podstawy.js"></script>
+<script src="js/c2-pomiary.js"></script>
+<script src="js/c3-obliczenia.js"></script>
+<script src="js/c4-mapy.js"></script>
+<script src="js/c5-prawo.js"></script>
+<script src="js/c6-praktyka.js"></script>
+<script src="js/slownik.js"></script>
+<script src="js/zlecenia.js"></script>
+<script src="js/app.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol!=='file:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+</body>
+</html>
